@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Robot – The Future of Intelligence</title>
+    <style>
+        /* ---- Reset & Base ---- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.8;
+            background: #111;
+            color: #f0f0f0;
+            padding: 50px;
+            overflow-x: hidden;
+            transition: background-color 0.5s, color 0.5s;
+        }
+
+        /* ---- Particles Background ---- */
+        #particles {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+        }
+
+        /* ---- Container ---- */
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            text-align: justify;
+        }
+
+        /* ---- Heading ---- */
+        h1 {
+            font-size: 3rem;
+            text-align: center;
+            margin-bottom: 50px;
+            font-weight: bold;
+            background: linear-gradient(90deg, #00ffff, #ff00ff, #00ff99);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: textGradient 5s linear infinite;
+            text-shadow: 0 0 10px #00ffff, 0 0 20px #ff00ff, 0 0 30px #00ff99;
+        }
+
+        /* ---- Text Gradient Animation ---- */
+        @keyframes textGradient {
+            0% {
+                background-position: 0%;
+            }
+
+            50% {
+                background-position: 100%;
+            }
+
+            100% {
+                background-position: 0%;
+            }
+        }
+
+        /* ---- Paragraphs ---- */
+        p {
+            font-size: 1.2rem;
+            margin-bottom: 40px;
+            text-align: justify;
+            background: rgba(255, 255, 255, 0.02);
+            padding: 20px;
+            border-radius: 15px;
+            transition: all 0.5s ease;
+            box-shadow: 0 0 20px rgba(0, 255, 255, 0.2);
+        }
+
+        p:hover {
+            transform: scale(1.02);
+            box-shadow: 0 0 40px rgba(0, 255, 255, 0.6), 0 0 80px rgba(255, 0, 255, 0.4);
+        }
+
+        /* ---- Dark Mode Button ---- */
+        .dark-mode-btn {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: linear-gradient(145deg, #00ffff, #ff00ff);
+            color: #111;
+            border: none;
+            padding: 12px 22px;
+            font-size: 1rem;
+            font-weight: bold;
+            border-radius: 15px;
+            cursor: pointer;
+            box-shadow: 0 4px 20px rgba(0, 255, 255, 0.5);
+            transition: all 0.3s ease-in-out;
+        }
+
+        .dark-mode-btn:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 30px rgba(0, 255, 255, 0.7), 0 0 40px rgba(255, 0, 255, 0.5);
+        }
+
+        /* ---- Light Mode ---- */
+        body.light-mode {
+            background: #f0f0f0;
+            color: #111;
+        }
+
+        body.light-mode h1 {
+            text-shadow: 0 0 5px #006666, 0 0 10px #009999;
+        }
+
+        body.light-mode p {
+            background: rgba(0, 0, 0, 0.02);
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+        }
+
+        body.light-mode .dark-mode-btn {
+            color: #f0f0f0;
+            background: #111;
+        }
+
+        body.light-mode .dark-mode-btn:hover {
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+        }
+
+        /* ---- Scroll Animation ---- */
+        .scroll-animate {
+            opacity: 0;
+            transform: translateY(50px);
+            transition: opacity 1s ease-out, transform 1s ease-out;
+        }
+
+        .scroll-animate.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* ---- Responsive ---- */
+        @media (max-width:768px) {
+            body {
+                padding: 20px;
+            }
+
+            h1 {
+                font-size: 2.2rem;
+            }
+
+            p {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <canvas id="particles"></canvas>
+    <button class="dark-mode-btn">Toggle Dark/Light Mode</button>
+
+    <div class="container">
+        <h1 class="scroll-animate">AI Robot – The Future of Intelligence</h1>
+
+        <p class="scroll-animate">In a world rapidly transformed by technological marvels, the AI Robot stands as the
+            pinnacle of human innovation and ambition. It is not merely a machine, but a living testament to the
+            extraordinary potential of artificial intelligence—a synthesis of human ingenuity, precision engineering,
+            and adaptive intelligence. Every movement, every calculation, and every interaction reflects a perfect
+            balance of logic, creativity, and foresight. This AI Robot learns from its environment, adapts to new
+            challenges, and anticipates needs even before they arise, becoming an indispensable partner in the pursuit
+            of progress. From the intricacies of complex problem-solving to the elegance of seamless automation, it
+            transcends conventional boundaries, transforming ordinary tasks into extraordinary experiences.</p>
+
+        <p class="scroll-animate">Powered by state-of-the-art neural networks and advanced cognitive algorithms, the AI
+            Robot operates with unmatched speed and accuracy, capable of understanding context, interpreting emotions,
+            and making decisions with astonishing insight. Its presence embodies a fusion of technology and artistry,
+            where each design element, from its sleek exterior to its intuitive interface, serves a purpose greater than
+            functionality alone—it inspires confidence, curiosity, and a sense of awe.</p>
+
+        <p class="scroll-animate">The AI Robot does not merely respond; it evolves. It interprets vast oceans of data,
+            extracts meaningful patterns, and continuously refines its understanding of the world, creating solutions
+            that were once the realm of imagination. It stands at the intersection of possibility and reality, offering
+            a glimpse into a future where intelligence is limitless, collaboration with machines is seamless, and human
+            potential is amplified to extraordinary levels.</p>
+
+        <p class="scroll-animate">Entering the realm of this AI Robot is stepping into a future sculpted by precision,
+            foresight, and imagination. It challenges what we know, redefines what is possible, and opens doors to
+            innovations that can reshape entire industries, revolutionize daily life, and propel humanity into uncharted
+            frontiers of achievement. Here, technology is not just a tool—it is a partner, a guide, and a force that
+            transforms vision into reality, forever altering the way we perceive the boundaries of intelligence,
+            creativity, and human endeavor.</p>
+    </div>
+
+    <script>
+        // ---- Dark/Light Mode ----
+        const btn = document.querySelector('.dark-mode-btn');
+        btn.addEventListener('click', () => { document.body.classList.toggle('light-mode'); });
+
+        // ---- Scroll Animation ----
+        const scrollElements = document.querySelectorAll('.scroll-animate');
+        const elementInView = (el, offset = 150) => el.getBoundingClientRect().top <= (window.innerHeight - offset);
+        const displayScrollElement = el => el.classList.add('show');
+        const handleScrollAnimation = () => { scrollElements.forEach(el => { if (elementInView(el)) displayScrollElement(el); }); };
+        window.addEventListener('scroll', handleScrollAnimation);
+        window.addEventListener('load', handleScrollAnimation);
+
+        // ---- Particles Effect ----
+        const canvas = document.getElementById('particles');
+        const ctx = canvas.getContext('2d');
+        canvas.width = window.innerWidth; canvas.height = window.innerHeight;
+        const particlesArray = [];
+        const colors = ['#00ffff', '#ff00ff', '#00ff99'];
+
+        class Particle {
+            constructor() { this.x = Math.random() * canvas.width; this.y = Math.random() * canvas.height; this.size = Math.random() * 2 + 1; this.color = colors[Math.floor(Math.random() * colors.length)]; this.speedX = Math.random() * 1 - 0.5; this.speedY = Math.random() * 1 - 0.5; }
+            update() { this.x += this.speedX; this.y += this.speedY; if (this.x > canvas.width) this.x = 0; if (this.x < 0) this.x = canvas.width; if (this.y > canvas.height) this.y = 0; if (this.y < 0) this.y = canvas.height; }
+            draw() { ctx.fillStyle = this.color; ctx.beginPath(); ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2); ctx.fill(); }
+        }
+        function init() { for (let i = 0; i < 150; i++) particlesArray.push(new Particle()); }
+        function animate() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            particlesArray.forEach(p => { p.update(); p.draw(); });
+            requestAnimationFrame(animate);
+        }
+        init(); animate();
+        window.addEventListener('resize', () => { canvas.width = window.innerWidth; canvas.height = window.innerHeight; });
+
+    </script>
+
+    <button onclick="translateToArabic()">ترجمة للعربية</button>
+
+    <div id="google_translate_element" style="display:none;"></div>
+
+    <script>
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement(
+                { pageLanguage: 'en' },
+                'google_translate_element'
+            );
+        }
+
+        function translateToArabic() {
+            var interval = setInterval(function () {
+                var select = document.querySelector(".goog-te-combo");
+                if (select) {
+                    select.value = "ar";
+                    select.dispatchEvent(new Event("change"));
+                    clearInterval(interval);
+                }
+            }, 500);
+        }
+    </script>
+
+    <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+<div class="info-card">
+            <h2>Coming Soon 🚀</h2>
+        </div>
+
+
+</body>
+
+</html>
